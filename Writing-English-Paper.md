@@ -88,13 +88,11 @@ a. Title과 Author 사이, Author과 Column 사이를 vpsace{음수cm}를 사용
 b. itemize 블록의 좌측 여백을 줄여본다. 운 좋으면 1줄 벌 수 있음. 아래는 예제 코드.
 
 `
-        \begin{itemize}
-            \item \textbf{Functionally and temporally correct simulation:} Tasks simulated on our tool preserve the same behaviors as if they were executed in the real ECUs. This means that all the tasks simulated on our tool send/receive the same data to/from the physical system at the same time guaranteeing identical performance as if they were executed on the real ECUs. For more details, readers are referred to \cite{RTSS:KS}.
-            
-            \item \textbf{Static and dynamic memory analysis:} Our tool provides static/dynamic memory usage of tasks. Using this feature, developers are able to adjust memory resources in advance to make tasks fit into the target ECU and ensure memory overflow will not occur when tasks are running on that target ECU.
-            
-            \item \textbf{Real-time hybrid simulation:} In the development process, some ECUs are implemented before others. Our tool is applicable to such hybrid environments by simulating only unimplemented ECUs interacting with the already implemented ECUs in real-time.
-            
-            \item \textbf{Automatic generation of ECU executable:} After verifying the design, our tool can automatically generate the ELF files for each ECU by merging the microkernel and task codes. The task codes may be hand-written C codes or MATLAB auto-generated codes.
-        \end{itemize}
+\usepackage{enumitem}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Dog:} I am dog.  
+    \item \textbf{Cat:} I am cat.
+    \item \textbf{Turtle:} I am turtle.     
+    \item \textbf{Tiger:} I am tiger.
+\end{itemize}
 `
