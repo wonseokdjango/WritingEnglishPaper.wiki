@@ -53,7 +53,7 @@ ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로�
 
 # 꿀팁 Pt3; Abstract 및 Introduction에 관하여
 
-## 꿀팁 Pt3.1. 약어 표기
+### 꿀팁 Pt3.1. 약어 표기
 
 abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 긴 용어에 대해 약어를 표기하고, 이후 기술에서는 약어로 대체하는 경우가 많음.
 
@@ -69,4 +69,13 @@ abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 �
 
 # 꿀팁 Pt5; Conclusion에 대하여
 
-#꿀팁 Pt6; Reference에 대하여
+# 꿀팁 Pt6; Reference에 대하여
+
+### 꿀팁 Pt6.1. Accept은 되었는데 아직 권/호수를 모르는 논문 참고한 경우
+
+간혹 자기가 소속된 연구실 논문 중 아직 권/호수가 정해지지 않은 accept 논문을 참고하게 되는 경우가 있음.
+
+이럴 때는 'to appear in'이라는 표현을 사용함.
+
+
+> 
