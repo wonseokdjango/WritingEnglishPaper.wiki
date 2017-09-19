@@ -83,9 +83,9 @@ abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 �
 
 ### 꿀팁 Pt7.1. Page limit을 넘어갈 때, 시도해 볼 수 있는 일들
 
-a. Title과 Author 사이, Author과 Column 사이를 vpsace{음수cm}를 사용해서 줄여본다. 운 좋으면 5-6줄 정도 벌 수 있음.
+**a.** Title과 Author 사이, Author과 Column 사이를 vpsace{음수cm}를 사용해서 줄여본다. 운 좋으면 5-6줄 정도 벌 수 있음.
 
-b. itemize 블록의 좌측 여백을 줄여본다. 운 좋으면 1줄 벌 수 있음. 
+**b.** itemize 블록의 좌측 여백을 줄여본다. 운 좋으면 1줄 벌 수 있음. 
 
 ```c_cpp
 \usepackage{enumitem}
@@ -96,3 +96,5 @@ b. itemize 블록의 좌측 여백을 줄여본다. 운 좋으면 1줄 벌 수 �
     \item \textbf{Tiger:} I am tiger.
 \end{itemize}
 ```
+
+**c.** 캡션 사이즈를 줄여본다. \usepackage[font=footnotesize]{caption}를 사용하면 캡션 사이즈가 적당히 줄어드는 것을 확인할 수 있음. 운 좋으면 캡션당 0.5줄 벌 수 있음.
