@@ -53,6 +53,18 @@ ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로�
 
 # 꿀팁 Pt3; Abstract 및 Introduction에 관하여
 
+## 꿀팁 Pt3.1. 약어 표기
+
+abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 긴 용어에 대해 약어를 표기하고, 이후 기술에서는 약어로 대체하는 경우가 많음.
+
+예를 들어, 'What You See Is What You Get'을 WYSIWYG으로 줄여서 표기하는 경우 등.
+
+약어 표기는 보통 **'풀네임 (약어)'**형식으로 표기함. 이 때, 풀네임과 약어 사이에 공백이 있어야하며, 풀네임의 알파벳 중 약어에서 드러날 알파벳은 대문자로 표기되어야 함.
+
+> 어색한 표기들 : ECU(Electronic Control Unit), Electronic Control Unit(ECU); 전자는 풀네임/약어 순서 틀림. 후자는 공백 없음.
+
+> 자연스러운 표기 : Electronic Control Unit (ECU)
+
 # 꿀팁 Pt4; 본문에 관하여
 
 # 꿀팁 Pt5; Conclusion에 대하여
