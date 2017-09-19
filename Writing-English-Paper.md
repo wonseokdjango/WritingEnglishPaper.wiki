@@ -29,27 +29,27 @@ ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로�
 
 그 외 제목과 저자 파트에 일반적으로 적용해 볼 수 있는 팁들은 아래와 같음.
 
-## 꿀팁 Pt2.1. Title 표기
+### 꿀팁 Pt2.1. Title 표기
 
 보통 제목에 특수문자는 넣지 않고, 몇몇 접속사/전치사 같은 단어를 제외하고는 모두 첫 글자를 대문자로 적는 경우가 많음.
 
-> 어색한 제목 : Functionally **And** Temporally Correct Simulation **Of** Cyber-Systems **For** Automotive Systems
+> 어색한 제목 : Functionally And Temporally Correct Simulation Of Cyber-Systems For Automotive Systems
 
-> 자연스러운 제목 : Functionally **and** Temporally Correct Simulation **of** Cyber-Systems **for** Automotive Systems
+> 자연스러운 제목 : Functionally and Temporally Correct Simulation of Cyber-Systems for Automotive Systems
 
 첫 글자를 대문자로 표기하지 않는 단어들의 예)
 
 > as a, an, and, as, at, but, by, for, in, nor, of, on, or, the, to, up
 
-## 꿀팁 Pt2.2. Author 표기
+### 꿀팁 Pt2.2. Author 표기
 
-대부분의 경우 논문의 저자에 교수님이 저자로 들어가게 되는데 교수님 이름은 대체로 마지막에 **', and 이름'** 형식으로 표기함.
+대부분의 경우 논문의 저자에 교수님이 저자로 들어가게 되는데 교수님 이름은 대체로 마지막에 ', and 이름' 형식으로 표기함.
 
 예를 들어, Tiger 교수님 연구실의 Dog, Cat, Turtle 학생이 논문을 작성하여 제출하는 경우,
 
-> 어색한 표기 : Dog, Cat, Turtle**, Tiger**
+> 어색한 표기 : Dog, Cat, Turtle, Tiger
 
-> 자연스러운 표기 : Dog, Cat, Turtle**, and Tiger**
+> 자연스러운 표기 : Dog, Cat, Turtle, and Tiger
 
 # 꿀팁 Pt3; Abstract 및 Introduction에 관하여
 
@@ -59,7 +59,7 @@ abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 �
 
 예를 들어, 'What You See Is What You Get'을 WYSIWYG으로 줄여서 표기하는 경우 등.
 
-약어 표기는 보통 **'풀네임 (약어)'**형식으로 표기함. 이 때, 풀네임과 약어 사이에 공백이 있어야하며, 풀네임의 알파벳 중 약어에서 드러날 알파벳은 대문자로 표기되어야 함.
+약어 표기는 보통 '풀네임 (약어)'형식으로 표기함. 이 때, 풀네임과 약어 사이에 공백이 있어야하며, 풀네임의 알파벳 중 약어에서 드러날 알파벳은 대문자로 표기되어야 함.
 
 > 어색한 표기들 : ECU(Electronic Control Unit), Electronic Control Unit(ECU); 전자는 풀네임/약어 순서 틀림. 후자는 공백 없음.
 
