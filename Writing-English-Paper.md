@@ -36,6 +36,7 @@ ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로�
 > 어색한 제목 : Functionally **And** Temporally Correct Simulation **Of** Cyber-Systems **For** Automotive Systems
 
 > 자연스러운 제목 : Functionally **and** Temporally Correct Simulation **of** Cyber-Systems **for** Automotive Systems
+
 첫 글자를 대문자로 표기하지 않는 단어들의 예.
 
 > as a, an, and, as, at, but, by, for, in, nor, of, on, or, the, to, up
