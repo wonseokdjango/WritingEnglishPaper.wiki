@@ -37,9 +37,19 @@ ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로�
 
 > 자연스러운 제목 : Functionally **and** Temporally Correct Simulation **of** Cyber-Systems **for** Automotive Systems
 
-첫 글자를 대문자로 표기하지 않는 단어들의 예.
+첫 글자를 대문자로 표기하지 않는 단어들의 예)
 
 > as a, an, and, as, at, but, by, for, in, nor, of, on, or, the, to, up
+
+## 꿀팁 Pt2.2. Author 표기
+
+대부분의 경우 논문의 저자에 교수님이 저자로 들어가게 되는데 교수님 이름은 대체로 마지막에 **', and 이름'** 형식으로 표기함.
+
+예를 들어, Tiger 교수님 연구실의 Dog, Cat, Turtle 학생이 논문을 작성하여 제출하는 경우,
+
+> 어색한 표기 : Dog, Cat, Turtle, Tiger
+
+> 자연스러운 표기 : Dog, Cat, Turtle, and Tiger
 
 # 꿀팁 Pt3; Abstract 및 Introduction에 관하여
 
