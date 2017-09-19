@@ -77,4 +77,24 @@ abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 �
 
 사용 예) 표기 형식 자체는 제출 학회에서 명시한 형식을 따라야 함.
 
-> Dog, Cat, Turtle and Tiger, Jungle Management System. to appear in IEEE Real-Time Systems Symposium(RTSS), Dec. 202-.
+> Dog, Cat, Turtle and Tiger, Jungle Management System. to appear in IEEE Real-Time Systems Symposium(RTSS), Dec. 2020.
+
+# 꿀팁 Pt7; 기타 잡스러운 꿀팁
+
+### 꿀팁 Pt7.1. Page limit을 넘어갈 때, 시도해 볼 수 있는 일들
+
+a. Title과 Author 사이, Author과 Column 사이를 vpsace{음수cm}를 사용해서 줄여본다. 운 좋으면 5-6줄 정도 벌 수 있음.
+
+b. itemize 블록의 좌측 여백을 줄여본다. 운 좋으면 1줄 벌 수 있음. 아래는 예제 코드.
+
+`
+        \begin{itemize}
+            \item \textbf{Functionally and temporally correct simulation:} Tasks simulated on our tool preserve the same behaviors as if they were executed in the real ECUs. This means that all the tasks simulated on our tool send/receive the same data to/from the physical system at the same time guaranteeing identical performance as if they were executed on the real ECUs. For more details, readers are referred to \cite{RTSS:KS}.
+            
+            \item \textbf{Static and dynamic memory analysis:} Our tool provides static/dynamic memory usage of tasks. Using this feature, developers are able to adjust memory resources in advance to make tasks fit into the target ECU and ensure memory overflow will not occur when tasks are running on that target ECU.
+            
+            \item \textbf{Real-time hybrid simulation:} In the development process, some ECUs are implemented before others. Our tool is applicable to such hybrid environments by simulating only unimplemented ECUs interacting with the already implemented ECUs in real-time.
+            
+            \item \textbf{Automatic generation of ECU executable:} After verifying the design, our tool can automatically generate the ELF files for each ECU by merging the microkernel and task codes. The task codes may be hand-written C codes or MATLAB auto-generated codes.
+        \end{itemize}
+`
