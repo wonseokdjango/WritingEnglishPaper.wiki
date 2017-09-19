@@ -73,9 +73,8 @@ abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 �
 
 ### 꿀팁 Pt6.1. Accept은 되었는데 아직 권/호수를 모르는 논문 참고한 경우
 
-간혹 자기가 소속된 연구실 논문 중 아직 권/호수가 정해지지 않은 accept 논문을 참고하게 되는 경우가 있음.
+간혹 자기가 소속된 연구실 논문 중 아직 권/호수가 정해지지 않은 accept 논문을 참고하게 되는 경우에는 'to appear in' 이라는 표현을 사용함.
 
-이럴 때는 'to appear in'이라는 표현을 사용함.
+사용 예) 표기 형식 자체는 제출 학회에서 명시한 형식을 따라야 함.
 
-
-> 
+> Dog, Cat, Turtle and Tiger, Jungle Management System. to appear in IEEE Real-Time Systems Symposium(RTSS), Dec. 202-.
