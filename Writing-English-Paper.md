@@ -47,9 +47,9 @@ ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로�
 
 예를 들어, Tiger 교수님 연구실의 Dog, Cat, Turtle 학생이 논문을 작성하여 제출하는 경우,
 
-> 어색한 표기 : Dog, Cat, Turtle, Tiger
+> 어색한 표기 : Dog, Cat, Turtle**, Tiger**
 
-> 자연스러운 표기 : Dog, Cat, Turtle, and Tiger
+> 자연스러운 표기 : Dog, Cat, Turtle**, and Tiger**
 
 # 꿀팁 Pt3; Abstract 및 Introduction에 관하여
 
