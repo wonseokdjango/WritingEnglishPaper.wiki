@@ -23,7 +23,11 @@ ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로�
 그 외 제목과 저자 파트에 일반적으로 적용해 볼 수 있는 팁들은 아래와 같음.
 
 ## 꿀팁 Pt2.1. Title 표기
-> ㅇㅁㄴㅇㅁㄴㅇ
+보통 제목에 특수문자는 넣지 않고, 몇몇 접속사/전치사 같은 단어를 제외하고는 모두 첫 글자를 대문자로 적는 경우가 많음.
+> 어색한 제목 : Functionally **And** Temporally Correct Simulation **Of** Cyber-Systems **For** Automotive Systems
+> 자연스러운 제목 : Functionally **and** Temporally Correct Simulation **of** Cyber-Systems **for** Automotive Systems
+첫 글자를 대문자로 표기하지 않는 단어들의 예.
+> as a, an, and, as, at, but, by, for, in, nor, of, on, or, the, to, up
 
 # 꿀팁 Pt3; Abstract 및 Introduction에 관하여
 
