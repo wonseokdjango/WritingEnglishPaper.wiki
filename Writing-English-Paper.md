@@ -79,7 +79,7 @@ abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 �
 
 > Dog, Cat, Turtle and Tiger, Jungle Management System. to appear in IEEE Real-Time Systems Symposium(RTSS), Dec. 2020.
 
-# 꿀팁 Pt7; 기타 잡스러운 꿀팁
+# 꿀팁 Pt7; 기타 잡스러운 나노팁
 
 ### 꿀팁 Pt7.1. Page limit을 넘어갈 때, 시도해 볼 수 있는 일들
 
@@ -87,20 +87,16 @@ a. Title과 Author 사이, Author과 Column 사이를 vpsace{음수cm}를 사용
 
 b. itemize 블록의 좌측 여백을 줄여본다. 운 좋으면 1줄 벌 수 있음. 아래는 예제 코드.
 
-`
+> \usepackage{enumitem}
 
-\usepackage{enumitem}
+> \begin{itemize}[leftmargin=*]
 
-\begin{itemize}[leftmargin=*]
+>     \item \textbf{Dog:} I am dog.
 
-    \item \textbf{Dog:} I am dog.  
+>     \item \textbf{Cat:} I am cat.
 
-    \item \textbf{Cat:} I am cat.
+>     \item \textbf{Turtle:} I am turtle.
+  
+>     \item \textbf{Tiger:} I am tiger.
 
-    \item \textbf{Turtle:} I am turtle.     
-
-    \item \textbf{Tiger:} I am tiger.
-
-\end{itemize}
-
-`
+> \end{itemize}
