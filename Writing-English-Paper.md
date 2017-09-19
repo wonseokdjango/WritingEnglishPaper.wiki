@@ -4,7 +4,7 @@
 
 이 문서에서는 그렇게 전승되어 온, 검색하기는 또 애매한 영문 논문 작성시의 꿀팁에 대하여 파트 별로 이야기합니다.
 # 목차
-1. [꿀팁 Pt6; Reference에 대하여](# 꿀팁 Pt6; Reference에 대하여)
+1. [꿀팁 Pt6; Reference에 대하여](#꿀팁 Pt6; Reference에 대하여)
 
 # 꿀팁 Pt1; tex 편집에 관하여
 
@@ -71,4 +71,4 @@ abstract나 introduction에서 논문 전체에서 자주 사용될 길이가 �
 
 # 꿀팁 Pt5; Conclusion에 대하여
 
-# 꿀팁 Pt6; Reference에 대하여
+#꿀팁 Pt6; Reference에 대하여
