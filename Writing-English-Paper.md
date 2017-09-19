@@ -1,17 +1,22 @@
 이 위키 문서는 영어 논문 작성 시 꿀팁에 대하여 기술합니다.
+
 논문 작성 시의 Convention은 주로 아는 형 또는 아는 형의 아는 형 또는 아는 형의 아는 형의 아는 동생을 통해 구비전승 됩니다.
+
 이 문서에서는 그렇게 전승되어 온, 검색하기는 또 애매한 영문 논문 작성시의 꿀팁에 대하여 파트 별로 이야기합니다.
 
 # 꿀팁 Pt1; tex 편집에 관하여
 
 논문을 쓸 때 tex('텍스'라고 읽지 않고 '텍'이라고 읽는다고 함...) 문법을 사용하여 작성하는 경우가 많음.
+
 tex는 C-code 처럼 생각하면 되는데,
 
 * 프로그램 작성 시 : **'C-code 작성 -> 컴파일 -> 바이너리'** 과정을 거치는 것 처럼
 * 논문(pdf 파일) 작성 시 : **'tex 파일 작성 -> tex 컴파일' -> 'pdf 파일'** 과정을 거치면 됨. 
 
 따라서, tex 파일 컴파일을 위해서 tex 컴파일러도 필요하고, 여러 유용한 기능들을 사용하기 위한(C로 치면 라이브러리) 패키지들도 필요함.
+
 이런걸 모두 다운로드 받는 건 매우 매우 귀찮고 오래 걸리는 일(진짜로 2시간 정도 소비됨)이므로 웹 기반 tex 편집 도구인 [ShareLaTeX](https://ko.sharelatex.com/)를 쓰는 것을 추천.
+
 ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로바로 논문 작성이 가능함.
 
 **NOTE.** 2017년 09월 기준 우리 연구실에서 ShareLaTeX이 설치된 서버를 가지고 있으므로 새로 논문 작성이 필요한 경우 관리자에게 계정을 만들어 달라고 요청하면 됨.
@@ -19,14 +24,20 @@ ShareLaTeX은 tex 컴파일러, 패키지 등을 설치할 필요 없이 바로�
 # 꿀팁 Pt2; Title 및 Authors에 관하여
 
 보통 논문을 제출할 학회에서는 Template tex 파일을 제공함.
+
 제목과 저자에 대한 표기 형식이 구체적으로 주어져 있다면 주어진 형식을 따르는 것을 기본으로 해야함.
+
 그 외 제목과 저자 파트에 일반적으로 적용해 볼 수 있는 팁들은 아래와 같음.
 
 ## 꿀팁 Pt2.1. Title 표기
+
 보통 제목에 특수문자는 넣지 않고, 몇몇 접속사/전치사 같은 단어를 제외하고는 모두 첫 글자를 대문자로 적는 경우가 많음.
+
 > 어색한 제목 : Functionally **And** Temporally Correct Simulation **Of** Cyber-Systems **For** Automotive Systems
+
 > 자연스러운 제목 : Functionally **and** Temporally Correct Simulation **of** Cyber-Systems **for** Automotive Systems
 첫 글자를 대문자로 표기하지 않는 단어들의 예.
+
 > as a, an, and, as, at, but, by, for, in, nor, of, on, or, the, to, up
 
 # 꿀팁 Pt3; Abstract 및 Introduction에 관하여
